@@ -2,6 +2,10 @@
 
 Django project for managing a restaurant kitchen, designed to improve communication and establish guidelines among the chefs in the kitchen.
 
+## Check it out!
+
+[Restaurant-Kitchen-Service project deployed to Render](https://restaurant-kitchen-service-xrg3.onrender.com)
+
 ## Features
 
 In this system, chefs can create new dishes and dish categories, as well as designate the chefs responsible for preparing each dish and specify the ingredients for a particular dish.
@@ -40,3 +44,8 @@ python manage.py runserver  # starts Django Server
 ## Demo
 
 ![Website Interface](demo.png)
+
+### Use these login credentials:
+
+    * Username: admin.user
+    * Password: 1qazcde3
