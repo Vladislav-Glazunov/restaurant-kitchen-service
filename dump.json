@@ -1,0 +1,617 @@
+[
+{
+    "model": "kitchen.dishtype",
+    "pk": 2,
+    "fields": {
+        "name": "Pizza"
+    }
+},
+{
+    "model": "kitchen.dishtype",
+    "pk": 3,
+    "fields": {
+        "name": "Pasta"
+    }
+},
+{
+    "model": "kitchen.dishtype",
+    "pk": 4,
+    "fields": {
+        "name": "Curries"
+    }
+},
+{
+    "model": "kitchen.dishtype",
+    "pk": 5,
+    "fields": {
+        "name": "Biscuits"
+    }
+},
+{
+    "model": "kitchen.dishtype",
+    "pk": 6,
+    "fields": {
+        "name": "Bread"
+    }
+},
+{
+    "model": "kitchen.dishtype",
+    "pk": 7,
+    "fields": {
+        "name": "Cakes"
+    }
+},
+{
+    "model": "kitchen.dishtype",
+    "pk": 8,
+    "fields": {
+        "name": "Desserts"
+    }
+},
+{
+    "model": "kitchen.dishtype",
+    "pk": 9,
+    "fields": {
+        "name": "Soups"
+    }
+},
+{
+    "model": "kitchen.cook",
+    "pk": 1,
+    "fields": {
+        "password": "pbkdf2_sha256$1500000$z6lPxn3CCfQkNv2CX2hy3a$mEHd8fY/y6lvUqz4diMjeZwTxLAnQ3EmGlU3Mf688Nk=",
+        "last_login": "2026-11-24T19:20:57.911Z",
+        "is_superuser": true,
+        "username": "admin.user",
+        "first_name": "",
+        "last_name": "",
+        "email": "",
+        "is_staff": true,
+        "is_active": true,
+        "date_joined": "2026-10-29T12:02:57.158Z",
+        "years_of_experience": 80,
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "kitchen.cook",
+    "pk": 2,
+    "fields": {
+        "password": "pbkdf2_sha256$1500000$EIxX1c7XeoCMccyj988Mky$O22zV/d2JzX1887Y3hnF7xNHu19hhded1jNk/0FlJZE=",
+        "last_login": null,
+        "is_superuser": false,
+        "username": "Chef_Andrii",
+        "first_name": "Andrii",
+        "last_name": "Martyniuk",
+        "email": "",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2026-10-29T16:34:07.161Z",
+        "years_of_experience": 4,
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "kitchen.cook",
+    "pk": 3,
+    "fields": {
+        "password": "pbkdf2_sha256$1500000$GwGF3dQ7Nmkso5iZc4couI$1qjek7SyIksXqX+Ov7N99pkZQ7ekIaqaHlEdlDZJR9I=",
+        "last_login": null,
+        "is_superuser": false,
+        "username": "Chef_Dacosta",
+        "first_name": "Quique",
+        "last_name": "Dacosta",
+        "email": "",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2026-11-01T13:40:11Z",
+        "years_of_experience": 40,
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "kitchen.cook",
+    "pk": 4,
+    "fields": {
+        "password": "pbkdf2_sha256$1500000$nOg1GMTa7duXT1qerLjEV5$TJELIr4eg4u3OQmWtraDMChjDCGfJXARxDlJrNTpwOo=",
+        "last_login": null,
+        "is_superuser": false,
+        "username": "Chef_Blumenthal",
+        "first_name": "Heston",
+        "last_name": "Blumenthal",
+        "email": "",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2026-11-01T13:46:23Z",
+        "years_of_experience": 31,
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "kitchen.cook",
+    "pk": 5,
+    "fields": {
+        "password": "pbkdf2_sha256$1500000$BIUbqFW8HRFECICFRjCwiQ$nt7oM1D5rP8ddvHVzQHxGtvLUMjx8eGs+Tyl4Gzyl+0=",
+        "last_login": null,
+        "is_superuser": false,
+        "username": "Chef_Adrià",
+        "first_name": "Ferran",
+        "last_name": "Adrià",
+        "email": "",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2026-11-01T13:49:27Z",
+        "years_of_experience": 45,
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "kitchen.cook",
+    "pk": 6,
+    "fields": {
+        "password": "pbkdf2_sha256$1500000$xe0JisvFV4xd17pg0xEF17$wavamjlx5iGhhAORcTXoINKQQtXbcu4Kf85jPnYpaLw=",
+        "last_login": null,
+        "is_superuser": false,
+        "username": "Chef_Jimenez_Bravo",
+        "first_name": "Hector",
+        "last_name": "Jimenez_Bravo",
+        "email": "",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2026-11-01T14:21:44Z",
+        "years_of_experience": 34,
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "kitchen.cook",
+    "pk": 7,
+    "fields": {
+        "password": "pbkdf2_sha256$1500000$hpPtevTv24otR0JZbSMAKC$n+3B3f4R/kW/xtyD+vN8WDjMHYX8wl+SZ40pKdahcZc=",
+        "last_login": null,
+        "is_superuser": false,
+        "username": "Chef_Klopotenko",
+        "first_name": "Yevhen",
+        "last_name": "Klopotenko",
+        "email": "",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2026-11-07T12:19:05Z",
+        "years_of_experience": 15,
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "kitchen.cook",
+    "pk": 8,
+    "fields": {
+        "password": "pbkdf2_sha256$1500000$G5bnrrO4CuX8RmNh3XUygL$t6TH+QF+8AH9U+S6/34tINv23rmpnHqdF0DfHJpMnzk=",
+        "last_login": null,
+        "is_superuser": false,
+        "username": "Chef_Bocuse",
+        "first_name": "Paul",
+        "last_name": "Bocuse",
+        "email": "",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2026-11-08T19:00:40.628Z",
+        "years_of_experience": 70,
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "kitchen.cook",
+    "pk": 9,
+    "fields": {
+        "password": "pbkdf2_sha256$1500000$n7hfL9QySeI8mrBnGaV6lR$2MCX7vAKU2sCo0O9YkA6btoJE+V3ag4X4NolfTG6Sbw=",
+        "last_login": null,
+        "is_superuser": false,
+        "username": "Chef_Oliver",
+        "first_name": "Jami",
+        "last_name": "Oliver",
+        "email": "",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2026-11-18T16:55:47.591Z",
+        "years_of_experience": 29,
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "kitchen.cook",
+    "pk": 10,
+    "fields": {
+        "password": "pbkdf2_sha256$1500000$FpVVd30XvoiwoGn1qA7kRb$xkkoJFRnkdUlLqxpI3aRIyxMFD5klhPBoDudrvx2vrM=",
+        "last_login": null,
+        "is_superuser": false,
+        "username": "Chef_Ramsay",
+        "first_name": "Gordon",
+        "last_name": "Ramsay",
+        "email": "",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2026-11-18T16:57:50.094Z",
+        "years_of_experience": 40,
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "kitchen.cook",
+    "pk": 11,
+    "fields": {
+        "password": "pbkdf2_sha256$1500000$eLh9Nu4PAIHpjKghAkAh7E$K9MHKEG8+bVHbtat68k+0P5qLA0Jd6Lakr04w0Cs2t8=",
+        "last_login": null,
+        "is_superuser": false,
+        "username": "Chef_Bourdain",
+        "first_name": "Anthony",
+        "last_name": "Bourdain",
+        "email": "",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2026-11-18T16:59:55.301Z",
+        "years_of_experience": 46,
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "kitchen.cook",
+    "pk": 12,
+    "fields": {
+        "password": "pbkdf2_sha256$1500000$Hq8u6MtImqKzaTmC5EEQVd$w+U7yecNp9l35jQEF+3/mVUTgPOux9KsEOq3uVVm/uU=",
+        "last_login": null,
+        "is_superuser": false,
+        "username": "Chef_Fly",
+        "first_name": "Robert",
+        "last_name": "Fly",
+        "email": "",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2026-11-18T17:03:44.941Z",
+        "years_of_experience": 39,
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "kitchen.cook",
+    "pk": 13,
+    "fields": {
+        "password": "pbkdf2_sha256$1500000$iYETqVYObnlz0wUMSjBztx$fbDHQiA5O2p2IBGkqZEmG2zaMnupiA8enJO/w0xsRvM=",
+        "last_login": null,
+        "is_superuser": false,
+        "username": "Chef_Ducasse",
+        "first_name": "Alain",
+        "last_name": "Ducasse",
+        "email": "",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2026-11-18T17:05:28.356Z",
+        "years_of_experience": 54,
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "kitchen.cook",
+    "pk": 14,
+    "fields": {
+        "password": "pbkdf2_sha256$1500000$ck6tYfJ9QLKYi2srU7EKtS$7duiip79C3VMasLT3jc47+oFBeT5ijV3HmmNpLC1LiI=",
+        "last_login": null,
+        "is_superuser": false,
+        "username": "Chef_Barber",
+        "first_name": "Dan",
+        "last_name": "Barber",
+        "email": "",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2026-11-18T17:08:10.338Z",
+        "years_of_experience": 32,
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "kitchen.cook",
+    "pk": 15,
+    "fields": {
+        "password": "pbkdf2_sha256$1500000$vfbvomm97nHyBmKkLBTVlW$2V6fQtYCUwTDezMSNk4nNcuce2dPTEIO66GtfgZapS4=",
+        "last_login": null,
+        "is_superuser": false,
+        "username": "Chef_Pierre_White",
+        "first_name": "Marco Pierre",
+        "last_name": "White",
+        "email": "",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2026-11-18T17:10:57Z",
+        "years_of_experience": 48,
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "kitchen.cook",
+    "pk": 16,
+    "fields": {
+        "password": "pbkdf2_sha256$1500000$kczOjZACllWnPuQtz5CJz9$L8t+/yCLnNW9BlNx8QYkCRiYLf/8g2C2S/Vxj3JfKuE=",
+        "last_login": "2026-11-18T19:44:48.966Z",
+        "is_superuser": false,
+        "username": "Chef_Khanna",
+        "first_name": "Vikas",
+        "last_name": "Khanna",
+        "email": "",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2026-11-18T17:13:51.800Z",
+        "years_of_experience": 35,
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "kitchen.cook",
+    "pk": 17,
+    "fields": {
+        "password": "pbkdf2_sha256$1500000$hcWxkzfvinNrisS3NeHQvs$PHfWxkdIqdbZbDHDj2fQW0lSYio36AoCL+6zxVJkN/k=",
+        "last_login": null,
+        "is_superuser": false,
+        "username": "Chef_Matsushima",
+        "first_name": "Nobuki",
+        "last_name": "Matsushima",
+        "email": "",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2026-11-18T17:20:51.844Z",
+        "years_of_experience": 60,
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "kitchen.cook",
+    "pk": 18,
+    "fields": {
+        "password": "pbkdf2_sha256$1500000$Wtx7stUvcwO5ORSL1IrIma$+fqZTOq2GA2/vWmU1J4JMQiDL07mIB851paozfpS3hI=",
+        "last_login": null,
+        "is_superuser": false,
+        "username": "Chef_Gagnaire",
+        "first_name": "Pierre",
+        "last_name": "Gagnaire",
+        "email": "",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2026-11-18T17:21:53.123Z",
+        "years_of_experience": 50,
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "kitchen.cook",
+    "pk": 19,
+    "fields": {
+        "password": "pbkdf2_sha256$1500000$w1HoINgXRNyaP7ABAENY7M$nHua+FTPuP595Mh3Frwpv4fSQyiKNkZ4C5421EbIy7A=",
+        "last_login": null,
+        "is_superuser": false,
+        "username": "Chef_Roca",
+        "first_name": "Joan",
+        "last_name": "Roca",
+        "email": "",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2026-11-18T17:22:27.333Z",
+        "years_of_experience": 43,
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "kitchen.cook",
+    "pk": 20,
+    "fields": {
+        "password": "pbkdf2_sha256$1500000$J2RRPUrdpfkO8dtBvStFZY$+HiVqCYjUUMhP+oSbXDtSCY6qRAogNz22BAdHglDu98=",
+        "last_login": null,
+        "is_superuser": false,
+        "username": "Chef_Fieri",
+        "first_name": "Guy",
+        "last_name": "Fieri",
+        "email": "",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2026-11-18T17:23:03.761Z",
+        "years_of_experience": 36,
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "kitchen.cook",
+    "pk": 21,
+    "fields": {
+        "password": "pbkdf2_sha256$1500000$MAqnft8fGPQ6VShKd4yi5S$G5MmDkyM46fvcGDPupvp5+qBETQEJ9YJnauN4/xGjHg=",
+        "last_login": null,
+        "is_superuser": false,
+        "username": "Chef_Ray",
+        "first_name": "Rachael",
+        "last_name": "Ray",
+        "email": "",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2026-11-18T17:23:33.938Z",
+        "years_of_experience": 35,
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "kitchen.ingredient",
+    "pk": 1,
+    "fields": {
+        "name": "Cheese"
+    }
+},
+{
+    "model": "kitchen.ingredient",
+    "pk": 2,
+    "fields": {
+        "name": "Tomato"
+    }
+},
+{
+    "model": "kitchen.ingredient",
+    "pk": 3,
+    "fields": {
+        "name": "Flour"
+    }
+},
+{
+    "model": "kitchen.ingredient",
+    "pk": 4,
+    "fields": {
+        "name": "Сabbage"
+    }
+},
+{
+    "model": "kitchen.ingredient",
+    "pk": 5,
+    "fields": {
+        "name": "Butter"
+    }
+},
+{
+    "model": "kitchen.ingredient",
+    "pk": 6,
+    "fields": {
+        "name": "Eggs"
+    }
+},
+{
+    "model": "kitchen.ingredient",
+    "pk": 7,
+    "fields": {
+        "name": "Pasta"
+    }
+},
+{
+    "model": "kitchen.ingredient",
+    "pk": 8,
+    "fields": {
+        "name": "Bacon"
+    }
+},
+{
+    "model": "kitchen.dish",
+    "pk": 1,
+    "fields": {
+        "name": "Pepperoni Pizza",
+        "description": "Spicy pizza with pepperoni",
+        "price": "156.00",
+        "dish_type": 2,
+        "cooks": [
+            1
+        ],
+        "ingredients": [
+            1,
+            2
+        ]
+    }
+},
+{
+    "model": "kitchen.dish",
+    "pk": 2,
+    "fields": {
+        "name": "Pepperoni Pasta",
+        "description": "Spicy pasta with pepperoni",
+        "price": "192.00",
+        "dish_type": 3,
+        "cooks": [
+            4
+        ],
+        "ingredients": [
+            1,
+            2
+        ]
+    }
+},
+{
+    "model": "kitchen.dish",
+    "pk": 3,
+    "fields": {
+        "name": "Napoleon",
+        "description": "Traditional layered cake",
+        "price": "147.00",
+        "dish_type": 7,
+        "cooks": [
+            8
+        ],
+        "ingredients": [
+            3,
+            6
+        ]
+    }
+},
+{
+    "model": "kitchen.dish",
+    "pk": 4,
+    "fields": {
+        "name": "Varenyky",
+        "description": "Traditional Ukrainian dumplings",
+        "price": "50.00",
+        "dish_type": 8,
+        "cooks": [
+            17
+        ],
+        "ingredients": [
+            3,
+            6
+        ]
+    }
+},
+{
+    "model": "kitchen.dish",
+    "pk": 5,
+    "fields": {
+        "name": "Karbonara",
+        "description": "Classic Italian pasta with bacon and chees",
+        "price": "250.00",
+        "dish_type": 3,
+        "cooks": [
+            13
+        ],
+        "ingredients": [
+            1,
+            7,
+            8
+        ]
+    }
+},
+{
+    "model": "kitchen.dish",
+    "pk": 6,
+    "fields": {
+        "name": "Tomato soup",
+        "description": "Classic tomato soup with fresh tomatoes and herbs",
+        "price": "25.50",
+        "dish_type": 9,
+        "cooks": [
+            15
+        ],
+        "ingredients": [
+            6,
+            7,
+            8
+        ]
+    }
+}
+]
